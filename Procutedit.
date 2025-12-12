@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProCutEdit - Video Editing Services</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+        .welcome {
+            background-color:#0f9d58;
+            text-align:center;
+            padding:30px;
+        }
+        .welcome h2 {
+            color:#fff;
+            margin:0;
+            font-size:2em;
+        }
+        .welcome p {
+            color:#fff;
+            margin:10px 0;
+            font-size:1.1em;
+        }
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 40px 0;
+        }
+        .service-card {
+            background-color: #1e1e1e;
+            border: 2px solid #0f9d58;
+            border-radius: 10px;
+            margin: 10px;
+            padding: 20px;
+            width: 250px;
+            text-align: center;
+        }
+        .service-card h2 {
+            color: #0f9d58;
+        }
+        .service-card p {
+            font-size: 1.2em;
+        }
+        .order-btn {
+            margin-top: 15px;
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #0f9d58;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .note {
+            color: #fff;
+            margin-top: 10px;
+            font-size: 0.95em;
+        }
+        .our-future {
+            background-color:#1a1a1a;
+            padding:40px;
+            text-align:center;
+        }
+        .qr-section {
+            background-color:#121212;
+            text-align:center;
+            padding:40px;
+        }
+        .send-video {
+            background-color:#1e1e1e;
+            text-align:center;
+            padding:40px;
+        }
+        .send-video input, .send-video textarea {
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+            border-radius:5px;
+            border:none;
+        }
+        .send-video button {
+            padding:10px 20px;
+            background-color:#0f9d58;
+            color:#fff;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #0a0a0a;
+        }
+        img.qr {
+            border:2px solid #0f9d58;
+            border-radius:10px;
+            width:200px;
+            height:200px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Welcome Section -->
+    <section class="welcome">
+        <h2>👋 Welcome to ProCutEdit!</h2>
+        <p>🎬 Get your videos professionally edited with fast delivery and affordable prices.</p>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="service-card">
+            <h2>Instagram Reels 🎥</h2>
+            <p>₹49 per video 💸</p>
+            <a href="upi://pay?pa=9939258921@fam&pn=ProCutEdit&cu=INR" class="order-btn">Pay & Order</a>
+            <p class="note">⚡ Note: After payment, please wait 2 hours ⏰ for your video editing to start.</p>
+        </div>
+        <div class="service-card">
+            <h2>YouTube Shorts 🎬</h2>
+            <p>₹79 per video 💰</p>
+            <a href="upi://pay?pa=9939258921@fam&pn=ProCutEdit&cu=INR" class="order-btn">Pay & Order</a>
+            <p class="note">⚡ Note: After payment, please wait 2 hours ⏰ for your video editing to start.</p>
+        </div>
+        <div class="service-card">
+            <h2>Long Videos 🍿</h2>
+            <p>₹599 per video 💎</p>
+            <a href="upi://pay?pa=9939258921@fam&pn=ProCutEdit&cu=INR" class="order-btn">Pay & Order</a>
+            <p class="note">⚡ Note: After payment, please wait 2 hours ⏰ for your video editing to start.</p>
+        </div>
+    </section>
+
+    <!-- Our Future Section -->
+    <section class="our-future">
+        <h2 style="color:#0f9d58;">🚀 Our Future</h2>
+        <p style="color:#fff; max-width:800px; margin:20px auto; font-size:1.1em;">
+            At ProCutEdit, we aim to become the most trusted video editing service for creators across India. 
+            Our future plans include offering advanced cinematic editing, AI-powered effects, 
+            personalized templates for social media, and expanding our services globally. 
+            We believe in helping creators save time while making their content stand out!
+        </p>
+    </section>
+
+    <!-- QR Code Section -->
+    <section class="qr-section">
+        <h2 style="color:#0f9d58;">📲 Scan & Pay / Order</h2>
+        <p style="color:#fff; margin:20px 0;">Scan this QR code to pay or place your order directly via UPI.</p>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=9939258921@fam&pn=ProCutEdit&cu=INR" alt="UPI QR Code" class="qr">
+        <p class="note">⚡ Note: After payment, please wait 2 hours ⏰ for your video editing to start.</p>
+    </section>
+
+    <!-- Send Your Video Section -->
+    <section class="send-video">
+        <h2 style="color:#0f9d58;">📤 Send Your Video</h2>
+        <p style="color:#fff; margin:20px 0;">Send your video to get it professionally edited. Use the form below or email us directly ✉️.</p>
+        
+        <form action="mailto:azixn160@gmail.com" method="post" enctype="text/plain" style="max-width:500px; margin:0 auto;">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <input type="text" name="video_link" placeholder="Video Link (Google Drive / WeTransfer)" required>
+            <textarea name="details" placeholder="Details about your video" rows="4"></textarea>
+            <button type="submit">Send Video</button>
+        </form>
+
+        <p style="color:#fff; margin-top:20px;">Or email directly: <a href="mailto:azixn160@gmail.com" style="color:#0f9d58;">azixn160@gmail.com</a></p>
+    </section>
+
+    <footer>
+        <p>Contact: 9939258921 | &copy; 2025 ProCutEdit</p>
+    </footer>
+</body>
+</html>
